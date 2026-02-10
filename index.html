@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EarthPulse - Climate Change Visualizer</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 EarthPulse</h1>
+        <p>Visualizing Climate Change Using NASA Data</p>
+    </header>
+
+    <section class="intro">
+        <h2>What is Climate Change?</h2>
+        <p>
+            Climate change refers to long-term changes in Earth's temperature.
+            NASA data shows that global temperatures are rising due to human
+            activities such as burning fossil fuels.
+        </p>
+    </section>
+
+    <label for="yearRange">Select Year Range:</label>
+    <input type="range" id="yearRange" min="5" max="11" value="11">
+
+
+    <section class="chart-section">
+        <h2>Global Temperature Change</h2>
+        <canvas id="tempChart"></canvas>
+    </section>
+
+    <section class="explanation">
+        <h2>What Does This Data Show?</h2>
+        <p>
+            The chart above shows the increase in global average temperature
+            over the years. A steady rise indicates warming of the Earth,
+            which leads to melting ice, rising sea levels, and extreme weather.
+        </p>
+    </section>
+
+    <footer>
+        <p>
+            Built for NASA Space Apps Challenge 🚀 <br>
+            Data Source: NASA GISS Surface Temperature Analysis (GISTEMP)
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
